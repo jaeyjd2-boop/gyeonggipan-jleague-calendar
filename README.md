@@ -18,7 +18,7 @@ Both feeds share stable fixture UIDs and output timestamps in UTC (`Z`).
 ## How to Subscribe
 
 - **Google Calendar (Web):** Open **Other calendars** → **From URL**, then paste one of the HTTPS `.ics` URLs above.
-- **Apple Calendar:** Choose **File** → **New Calendar Subscription…**, then paste one of the HTTPS `.ics` URLs above.
+- **Apple Calendar (macOS):** Choose **File** → **New Calendar Subscription…**, then paste one of the HTTPS `.ics` URLs above.
 
 ### URL Subscription vs. One-Time Import
 
@@ -27,6 +27,6 @@ Both feeds share stable fixture UIDs and output timestamps in UTC (`Z`).
 
 ## Schedule & Data Notes
 
-- **Kickoff time TBD:** Matches without a confirmed kickoff time remain on the web schedule pages only and are excluded from the `.ics` feeds (no placeholder all-day events).
+- **Kickoff time TBD:** Matches with no announced kickoff time remain on the web schedule pages only and are excluded from the `.ics` feeds (no placeholder all-day events).
 - **Confirmed vs. tentative times:** Matches with a kickoff time that have not yet been cross-checked against the official J.League schedule may appear with `STATUS:TENTATIVE` in the feed; officially verified kickoff times use `STATUS:CONFIRMED`.
 - **Club fixtures vs. player appearances:** These schedules track each player's **club fixtures**, not guaranteed appearances or starting lineups. Check official matchday announcements for actual player participation.
